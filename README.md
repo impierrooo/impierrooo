@@ -54,10 +54,10 @@ que j'avais d'abord construite pour mon seul poste.
 
 Ils sont privés. Je peux en parler, pas encore montrer le code.
 
-**Hermine** - une chaîne d'agents IA qui prépare l'avis d'une autorité
-environnementale sur une étude d'impact. La rédactrice dépose les pièces
-d'un dossier, de 700 à 2 600 pages, valide les enjeux proposés, puis
-télécharge un projet d'avis de 13 à 18 pages, en Word, sur le modèle de son
+**Hermine** - une chaîne d'agents IA qui prépare l'évaluation
+environnementale d'une étude d'impact. La rédactrice dépose les pièces d'un
+dossier, de 700 à 2 600 pages, valide les enjeux proposés, puis télécharge
+un projet d'évaluation de 13 à 18 pages, en Word, sur le modèle de son
 service. Entre les deux, douze étapes s'enchaînent : lire chaque page,
 reconnaissance de caractères comprise, en tirer des faits prouvés par une
 citation et sa page, analyser la séquence éviter, réduire, compenser,
@@ -65,7 +65,7 @@ rédiger chaque partie, puis la faire relire par un agent qui ne l'a pas
 écrite. 14 agents se partagent le travail, chaque étape est suivie d'un
 contrôle par le code, et toutes les reprises sont bornées. Sur un dossier
 réel tenu à l'écart, 821 pages, elle garde 845 faits sur 853 au contrôle de
-citation, propose 7 enjeux qui couvrent les 5 de l'avis signé et rend 18
+citation, propose 7 enjeux qui couvrent les 5 plus notables et rend 18
 pages en 70 minutes. Claude Code, FastAPI, React et TypeScript, Docker, 240
 tests, et une page sans aucune violation des règles d'accessibilité WCAG 2.2
 AA. Un installateur la pose sur un poste Windows, la met à jour au lancement
